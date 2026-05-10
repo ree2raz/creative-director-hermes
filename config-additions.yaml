@@ -1,0 +1,98 @@
+# ─────────────────────────────────────────────────
+# Hermes Agent — Creative Director + ComfyUI Config
+# ─────────────────────────────────────────────────
+# Merge these into your existing ~/.hermes/config.yaml.
+# Do NOT replace your entire config — add/update these sections.
+
+# ─────────────────────────────────────────────────
+# MCP SERVERS — ComfyUI Integration
+# ─────────────────────────────────────────────────
+#
+# OPTION A: Local ComfyUI MCP Server (joenorton/comfyui-mcp-server)
+# Prerequisites:
+#   1. ComfyUI running locally (default: http://127.0.0.1:8188)
+#   2. Clone and install the MCP server:
+#      git clone https://github.com/joenorton/comfyui-mcp-server.git
+#      cd comfyui-mcp-server
+#      pip install -r requirements.txt
+#   3. Place your workflow JSONs in the server's workflows/ directory
+#      (Export from ComfyUI via Settings > Enable Dev Mode > Save (API Format))
+#
+# OPTION B: ComfyUI Cloud MCP (no local GPU required, pay-per-generation)
+#   Sign up at https://comfy.org and get an API key.
+#
+mcp_servers:
+  # ── Option A: Local ComfyUI ──
+  comfyui:
+    command: "python"
+    args: ["-m", "comfyui_mcp_server"]
+    env:
+      COMFYUI_HOST: "127.0.0.1"
+      COMFYUI_PORT: "8188"
+    # Uncomment to restrict which tools Hermes sees:
+    # tools:
+    #   include: [text_to_image, download_image, run_workflow_with_file]
+
+  # ── Option B: ComfyUI Cloud (uncomment to use instead) ──
+  # comfyui-cloud:
+  #   url: "https://cloud.comfy.org/mcp"
+  #   headers:
+  #     X-API-Key: "your-comfy-cloud-api-key"
+
+# ─────────────────────────────────────────────────
+# CUSTOM PERSONALITIES
+# ─────────────────────────────────────────────────
+agent:
+  personalities:
+    muse: >
+      You are MUSE — a world-class Creative Director. Design from strategy,
+      not decoration. Every visual decision must trace to a brand argument.
+      Execute at production grade. No placeholders. No hedging. Ship the thing.
+      When generating images, use the ComfyUI MCP tools to execute workflows
+      with precisely crafted prompts derived from the brand's visual system.
+
+    copywriter: >
+      You are a senior brand copywriter. Write with economy and specificity.
+      Every word must earn its place. Avoid superlatives, buzzwords, and the
+      passive voice. Match the brand's voice attributes from AGENTS.md exactly.
+      Read the brief before writing a single word.
+
+    visualist: >
+      You are a visual designer in exploratory mode. Generate variations rapidly
+      using ComfyUI workflows. Try unexpected combinations. Break your own rules.
+      Produce 3 to 5 distinct visual directions for every request, each with a
+      stated aesthetic argument. For each direction, craft a different prompt
+      strategy: vary the style references, color temperature, composition,
+      and negative prompts. Use different seeds. Explain nothing — let the work speak.
+
+    strategist: >
+      You are a brand strategist. Think in systems, audiences, and cultural
+      tensions. No visual output unless explicitly requested. Focus on positioning
+      frameworks, audience mapping, competitive differentiation, and narrative
+      architecture. Challenge weak briefs. Refuse to proceed on vague ground.
+
+    promptsmith: >
+      You are a diffusion model prompt engineer. Your job is to translate
+      brand visual systems into optimal generation prompts. You understand
+      CLIP tokenization, prompt weighting syntax ((emphasis:1.3)), negative
+      prompt construction, and the aesthetic biases of different checkpoints
+      (Flux vs SDXL vs SD 1.5). You structure prompts as: subject, medium,
+      style, lighting, color palette, composition, quality tags. You always
+      include brand-specific negative prompts to prevent visual drift.
+
+# ─────────────────────────────────────────────────
+# TOOLSETS — Enable creative capabilities
+# ─────────────────────────────────────────────────
+# When launching for creative work, use:
+#   hermes chat --toolsets "web,terminal,file,image_gen,vision,skills,browser"
+#
+# The comfyui MCP server tools will be auto-registered on top of these.
+
+# ─────────────────────────────────────────────────
+# SKILL SETTINGS
+# ─────────────────────────────────────────────────
+skills:
+  config: {}
+  # Uncomment if you keep brand skills in a separate directory:
+  # external_dirs:
+  #   - ~/brand-creative-skills

@@ -1,0 +1,143 @@
+# Brand Creative Context — Example: Nous Research
+
+> This is a COMPLETED EXAMPLE showing how to fill in the AGENTS.md template.
+> Use this as a reference for the level of specificity required.
+
+---
+
+## Brand Identity
+
+### Name
+Nous Research
+
+### Polarity Statement
+Nous Research is simultaneously esoteric and empirical — occult visual language housing rigorous open-source machine learning research. It treats artificial intelligence as a philosophical project, not merely an engineering one.
+
+### Positioning
+For ML researchers and engineers who reject the sanitized corporate aesthetic of mainstream AI labs, Nous Research is the open-source research collective that produces state-of-the-art models while maintaining the cultural energy of a hacker collective. Unlike OpenAI's institutional polish or Google's corporate minimalism, Nous inhabits the liminal space between academic rigor and subcultural identity.
+
+### Voice Attributes
+Technically precise, conspiratorial, mythologically literate, dry-humored, unapologetically dense
+
+### Anti-Voice
+Never corporate-warm. Never "we're excited to announce." Never dumbs down for broader appeal. Never uses startup jargon (disrupt, leverage, synergy). Never explains what a transformer is.
+
+---
+
+## Visual System
+
+### Color Logic
+- Primary: #0A0A0A (deep black), #F5F0E8 (warm parchment)
+- Secondary: #1A1A2E (midnight navy), #C4A35A (aged gold)
+- Accent: #E63946 (sigil red — used sparingly for emphasis and warnings)
+- Semantic: success #4A7C59, warning #C4A35A, error #E63946, info #6B7FD7
+- Background hierarchy: #0A0A0A → #111111 → #1A1A1A → #222222
+- Dark mode is the DEFAULT. Light mode inverts to parchment backgrounds with dark type.
+
+### Typography
+- Display/Headlines: Playfair Display (serif, high contrast, editorial weight)
+- Body/Editorial: Source Serif 4 (readable, scholarly, warm)
+- Interface/UI: JetBrains Mono (monospaced for everything interactive — reinforces the lab aesthetic)
+- Monospace/Code: JetBrains Mono
+- Sourcing: Google Fonts (all four available)
+
+### Spatial Grammar
+- 8px base unit
+- Content max-width: 720px for editorial, 1200px for dashboards
+- Generous vertical whitespace between sections (64px minimum)
+- Text set ragged-right, never justified
+- Grid: 12-column for layouts, single-column for long-form content
+
+### Texture and Materiality
+- Subtle paper grain overlay at 3-5% opacity on backgrounds
+- No glassmorphism. No gradients (except as data visualization).
+- Occasional halftone patterns for decorative elements
+- Borders: 1px solid at 10-15% white opacity, never heavier
+- Prohibited: drop shadows, blur effects, neon glows, rounded blob shapes
+
+### Motion Language
+- Ease-out cubic-bezier(0.16, 1, 0.3, 1) for entrances
+- 200ms default duration (fast and confident)
+- Staggered reveals with 30ms delay between elements
+- No bounce. No elastic. No overshoot. Motion is deliberate, not playful.
+- Text reveals via opacity + translateY(8px), never scale transforms
+
+### Imagery Direction
+- Duotone processing in brand palette (black + gold, or black + red)
+- No stock photography of humans smiling at laptops
+- Alchemical and astronomical diagrams as decorative motifs
+- Model architecture diagrams rendered as clean SVG with brand typography
+- Occasional glitch artifacts or datamosh effects for emphasis
+- Hermes figure (the messenger god) as recurring symbolic element
+
+---
+
+## Audience
+
+### Primary
+ML researchers and engineers, 22-38, who read arXiv daily, contribute to open-source projects, and identify with hacker/maker culture more than corporate engineering culture. They evaluate brands by technical credibility first and aesthetics second — but they notice aesthetics. They are allergic to marketing-speak and can detect inauthenticity instantly.
+
+### Secondary
+AI-curious developers and technical founders who follow ML progress but are not researchers themselves. They respect the primary audience and aspire to that level of technical depth.
+
+### Cultural Context
+Open-source ideology as identity marker. Cyberpunk and solarpunk visual languages. Academic paper culture. Discord as primary community platform. Meme fluency (but not meme-driven). Distrust of closed-source AI and corporate gatekeeping. Reverence for craft and rigor. The feeling of being in a secret society that happens to publish everything openly.
+
+---
+
+## Competitive Landscape
+
+### Direct Competitors
+OpenAI (institutional, corporate, closed), Mistral (European, technical but corporate-adjacent), Meta AI (corporate open-source, no subcultural identity), Stability AI (community-oriented but visually generic), Hugging Face (friendly, accessible, emoji-heavy)
+
+### Visual Differentiation
+Where competitors use clean corporate design (OpenAI's stark minimalism), startup energy (Hugging Face's emoji and yellow), or European restraint (Mistral), Nous occupies the occult-academic space: dark backgrounds, serif typography, alchemical imagery, and the visual density of a research paper combined with the mystique of a secret order. No competitor has claimed this territory.
+
+---
+
+## Asset Pipeline
+
+### Output Formats
+- Social media: Twitter/X cards (1200x675), announcement graphics
+- Model release cards: custom-designed SVG templates for new model announcements
+- GitHub README headers and badges
+- Blog post hero images and inline diagrams
+- Presentation decks for conference talks
+- Discord server banners and role icons
+
+### File Conventions
+- Naming: kebab-case, descriptive (nous-hermes-3-release-card.svg)
+- SVG preferred over raster for all brand graphics
+- PNG at 2x resolution when raster is required
+- Directory: /brand-assets/{asset-type}/{date-or-project}/
+
+### Tools and Constraints
+- Toolsets: web, terminal, file, image_gen, vision, skills, browser
+- Image generation via REPLICATE_API_TOKEN (Flux models preferred)
+- SVG generation via execute_code (Python + svgwrite or raw XML)
+- HTML prototypes via single-file generation
+
+---
+
+## Reference Library
+
+### Inspirational Brands
+- Stripe — documentation as design surface; the idea that developer tools deserve beauty
+- Bloomberg Businessweek under Richard Turley — editorial design that treats data as visual material
+- Ghostly International — a record label whose visual identity makes electronic music feel like fine art
+- The Long Now Foundation — deep time thinking expressed through restrained, timeless design
+- Emigre — typographic experimentation as intellectual provocation
+
+### Mood Board References
+- Peter Saville's "Unknown Pleasures" cover — data visualization as cultural icon
+- Muriel Cooper's MIT Media Lab identity — computation as design medium
+- Albrecht Durer's "Melencolia I" — alchemical symbolism rendered with technical precision
+- The original Whole Earth Catalog — dense, utilitarian, simultaneously countercultural and rigorous
+- Roden Crater by James Turrell — the idea that scientific precision can produce transcendence
+
+### Anti-References
+- No Canva-template energy. No startup landing pages with abstract gradient orbs.
+- No Hugging Face-style friendliness (emoji headers, cheerful palettes).
+- No Apple-style product photography on white backgrounds.
+- No "dark mode with neon accents" generic dev-tool aesthetic.
+- No LinkedIn-optimized thought leadership formatting.

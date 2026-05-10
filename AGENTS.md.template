@@ -1,0 +1,127 @@
+# Brand Creative Context
+
+> Clone this file and fill it in for each brand engagement.
+> Place the completed version in your project's working directory as `AGENTS.md`.
+> Hermes loads it at session start and it shapes every response within that project.
+
+---
+
+## Brand Identity
+
+### Name
+<!-- e.g., Nous Research, Arc Browser, Monocle -->
+
+### Polarity Statement
+<!-- The productive tension at the brand's core. Format: "[Brand] is simultaneously ___ and ___."
+     Example: "Nous Research is simultaneously esoteric and empirical — occult aesthetics housing rigorous machine learning research." -->
+
+### Positioning
+<!-- One sentence: Who is this for, what does it replace, and why does it deserve to exist? -->
+
+### Voice Attributes
+<!-- 3-5 adjectives that define how the brand speaks. Be specific.
+     BAD: "professional, innovative, friendly"
+     GOOD: "laconic, technically precise, dry-humored, conspiratorial" -->
+
+### Anti-Voice
+<!-- What does this brand NEVER sound like? Just as important as voice.
+     Example: "Never corporate-warm. Never 'we're excited to announce.' Never explains the obvious." -->
+
+---
+
+## Visual System
+
+### Color Logic
+<!-- Define with hex codes and roles:
+     - Primary:
+     - Secondary:
+     - Accent:
+     - Semantic (success/warning/error/info):
+     - Background/Surface hierarchy:
+     - Dark mode behavior: -->
+
+### Typography
+<!-- Specific typefaces with roles:
+     - Display/Headlines:
+     - Body/Editorial:
+     - Interface/UI:
+     - Monospace/Code:
+     - Sourcing: (Google Fonts, Adobe Fonts, self-hosted, licensed) -->
+
+### Spatial Grammar
+<!-- Grid system, whitespace philosophy, density rules, breakpoint logic -->
+
+### Texture and Materiality
+<!-- Grain, noise, gradients, glassmorphism, paper textures, halftone, etc.
+     Be specific about what the brand uses and what it prohibits. -->
+
+### Motion Language
+<!-- Easing curves, transition durations, entrance/exit patterns, scroll behavior.
+     Example: "Ease-out cubic for entrances, 300ms default, staggered reveals with 50ms delay, no bounce." -->
+
+### Imagery Direction
+<!-- Photography style, illustration approach, iconography system, generative/computational elements.
+     Example: "Duotone photography in brand palette, no stock humans, custom line icons at 1.5px stroke, occasional glitch artifacts." -->
+
+---
+
+## Audience
+
+### Primary
+<!-- Demographics + psychographics. Be ruthlessly specific.
+     Example: "ML engineers and researchers, 25-40, who identify more with hacker culture than corporate engineering. They read arXiv before Twitter. They care about open-source ideology. They distrust marketing." -->
+
+### Secondary
+<!-- -->
+
+### Cultural Context
+<!-- What subcultures, communities, aesthetics, or movements does this audience inhabit?
+     Example: "Open-source ethos, cyberpunk visual language, academic rigor, meme fluency, distrust of big tech gatekeeping." -->
+
+---
+
+## Competitive Landscape
+
+### Direct Competitors
+<!-- Who competes for the same audience's attention? -->
+
+### Visual Differentiation
+<!-- What do competitors look like, and how does this brand visually diverge? -->
+
+---
+
+## Asset Pipeline
+
+### Output Formats
+<!-- What the agent should generate:
+     - Social media graphics (platforms, dimensions)
+     - Presentation decks
+     - Web components (landing pages, microsites)
+     - Email templates
+     - Print-ready assets
+     - Motion/animation
+     - Brand guideline documents -->
+
+### File Conventions
+<!-- Naming, directory structure, export formats (SVG preferred over PNG, etc.) -->
+
+### Tools and Constraints
+<!-- Which Hermes toolsets are active for this project.
+     Recommended: web, terminal, file, image_gen, vision, skills, browser
+     API keys needed: REPLICATE_API_TOKEN or equivalent for image_generate -->
+
+---
+
+## Reference Library
+
+### Inspirational Brands
+<!-- Brands whose identity work is worth studying for this engagement. Be specific about WHAT you admire, not just the name.
+     Example: "Stripe — their documentation design treats developer docs as a first-class product surface, not an afterthought." -->
+
+### Mood Board References
+<!-- URLs, image descriptions, or specific works.
+     Example: "Peter Saville's Unknown Pleasures cover — data visualization as cultural icon." -->
+
+### Anti-References
+<!-- What this brand must NOT look like. Equally important.
+     Example: "No Canva-template energy. No startup landing page with abstract gradient orbs." -->
